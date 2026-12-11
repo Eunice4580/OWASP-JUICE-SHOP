@@ -1,6 +1,6 @@
 Penetration Test Report — OWASP Juice Shop
 
-Target: OWASP Juice Shop, Docker image bkimminich/juice-shop:v17.1.1 (confirm exact tag via docker inspect juice-shop --format='{{.Config.Image}}' and the version banner at /#/score-board), run locally on http://localhost:3000
+Target: OWASP Juice Shop, Docker image `bkimminich/juice-shop@sha256:4ad6595d7d2163136f8e54aaf6a38dea37aa1d470f46cd4da1160e659f6ccccd`, run locally on `http://localhost:3000`
 Tester: Eunice Mwendwa
 Scope: Local Docker instance, authorized self-testing lab only
 
